@@ -573,7 +573,7 @@ public class PokeTradeBotSV(PokeTradeHub<PK9> Hub, PokeBotState Config) : PokeRo
         await Click(X, 1_000, token).ConfigureAwait(false);
 
         // Handle the news popping up.
-        if (await SwitchConnection.IsProgramRunning(LibAppletWeID, token).ConfigureAwait(false))
+        if (await SwitchConnection.IsProgramRunning(LibAppletWebID, token).ConfigureAwait(false))
         {
             Log("News detected, will close once it's loaded!");
             await Task.Delay(5_000, token).ConfigureAwait(false);
@@ -615,7 +615,7 @@ public class PokeTradeBotSV(PokeTradeHub<PK9> Hub, PokeBotState Config) : PokeRo
         }
 
         // Handle the news popping up.
-        if (await SwitchConnection.IsProgramRunning(LibAppletWeID, token).ConfigureAwait(false))
+        if (await SwitchConnection.IsProgramRunning(LibAppletWebID, token).ConfigureAwait(false))
         {
             Log("News detected, will close once it's loaded!");
             await Task.Delay(5_000, token).ConfigureAwait(false);
